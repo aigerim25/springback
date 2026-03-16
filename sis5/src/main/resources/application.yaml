@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: sis5
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/springdb
+    username: postgres
+    password: aiko2502
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: true
+
